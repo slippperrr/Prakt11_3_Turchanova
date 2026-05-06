@@ -1,0 +1,16 @@
+C:\Users\dashi\OneDrive\Рабочий стол\Алгаритмы\Prakt11_3_Turchanova\Prakt11_3_Turchanova\bin\Debug\net10.0-windows\Prakt11_3_Turchanova.exe
+C:\Users\dashi\OneDrive\Рабочий стол\Алгаритмы\Prakt11_3_Turchanova\Prakt11_3_Turchanova\bin\Debug\net10.0-windows\Prakt11_3_Turchanova.deps.json
+C:\Users\dashi\OneDrive\Рабочий стол\Алгаритмы\Prakt11_3_Turchanova\Prakt11_3_Turchanova\bin\Debug\net10.0-windows\Prakt11_3_Turchanova.runtimeconfig.json
+C:\Users\dashi\OneDrive\Рабочий стол\Алгаритмы\Prakt11_3_Turchanova\Prakt11_3_Turchanova\bin\Debug\net10.0-windows\Prakt11_3_Turchanova.dll
+C:\Users\dashi\OneDrive\Рабочий стол\Алгаритмы\Prakt11_3_Turchanova\Prakt11_3_Turchanova\bin\Debug\net10.0-windows\Prakt11_3_Turchanova.pdb
+C:\Users\dashi\OneDrive\Рабочий стол\Алгаритмы\Prakt11_3_Turchanova\Prakt11_3_Turchanova\obj\Debug\net10.0-windows\Prakt11_3_Turchanova.Form1.resources
+C:\Users\dashi\OneDrive\Рабочий стол\Алгаритмы\Prakt11_3_Turchanova\Prakt11_3_Turchanova\obj\Debug\net10.0-windows\Prakt11_3_Turchanova.csproj.GenerateResource.cache
+C:\Users\dashi\OneDrive\Рабочий стол\Алгаритмы\Prakt11_3_Turchanova\Prakt11_3_Turchanova\obj\Debug\net10.0-windows\Prakt11_3_Turchanova.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dashi\OneDrive\Рабочий стол\Алгаритмы\Prakt11_3_Turchanova\Prakt11_3_Turchanova\obj\Debug\net10.0-windows\Prakt11_3_Turchanova.AssemblyInfoInputs.cache
+C:\Users\dashi\OneDrive\Рабочий стол\Алгаритмы\Prakt11_3_Turchanova\Prakt11_3_Turchanova\obj\Debug\net10.0-windows\Prakt11_3_Turchanova.AssemblyInfo.cs
+C:\Users\dashi\OneDrive\Рабочий стол\Алгаритмы\Prakt11_3_Turchanova\Prakt11_3_Turchanova\obj\Debug\net10.0-windows\Prakt11_3_Turchanova.csproj.CoreCompileInputs.cache
+C:\Users\dashi\OneDrive\Рабочий стол\Алгаритмы\Prakt11_3_Turchanova\Prakt11_3_Turchanova\obj\Debug\net10.0-windows\Prakt11_3_Turchanova.dll
+C:\Users\dashi\OneDrive\Рабочий стол\Алгаритмы\Prakt11_3_Turchanova\Prakt11_3_Turchanova\obj\Debug\net10.0-windows\refint\Prakt11_3_Turchanova.dll
+C:\Users\dashi\OneDrive\Рабочий стол\Алгаритмы\Prakt11_3_Turchanova\Prakt11_3_Turchanova\obj\Debug\net10.0-windows\Prakt11_3_Turchanova.pdb
+C:\Users\dashi\OneDrive\Рабочий стол\Алгаритмы\Prakt11_3_Turchanova\Prakt11_3_Turchanova\obj\Debug\net10.0-windows\Prakt11_3_Turchanova.genruntimeconfig.cache
+C:\Users\dashi\OneDrive\Рабочий стол\Алгаритмы\Prakt11_3_Turchanova\Prakt11_3_Turchanova\obj\Debug\net10.0-windows\ref\Prakt11_3_Turchanova.dll
